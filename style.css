@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #544079 );
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#drawingArea {
+    border: 3px solid #4b7e6d;
+    border-radius: 10px;
+    cursor: crosshair;
+    background: #f9f9f9;
+    display: block;
+}
+.controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ff6b6b;
+    color: white;
+    font-weight: bold;
+}
+button:hover {
+    background: #ff5252;
+}
+.instructions {
+    margin-top: 15px;
+    text-align: center;
+    color: #666;
+}
